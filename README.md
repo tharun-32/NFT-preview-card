@@ -28,8 +28,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: https://github.com/tharun-32/Testimonials-grid-section
-- Live Site URL: https://testimonial-grit-section.netlify.app/
+- Solution URL: https://github.com/tharun-32/NFT-preview-card
+- Live Site URL: https://nft-tharun.netlify.app/
 
 ## My process
 
