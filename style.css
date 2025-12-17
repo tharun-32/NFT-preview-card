@@ -1,0 +1,129 @@
+:root{
+    --backgroundcolor : hsl(217, 54%, 11%);
+    --containercolor : hsl(216, 50%, 16%);
+    --linecolor : hsl(215, 32%, 27%);
+    --whitecolor : hsl(0, 0%, 100%);
+    --ethcolor : hsl(178, 100%, 50%);
+    --primarycolor: hsl(215, 51%, 70%);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+html{
+    background-color: var(--backgroundcolor);
+    color: var(--primarycolor);
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.image{
+    cursor: pointer;
+    position: relative;
+}   
+.Equilibrium{
+    width: 100%;
+    border-radius: 10px;
+}
+.overlay{
+    background-color: var(--ethcolor);
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 5px;
+    right:0;
+    border-radius: 10px;
+    opacity: 0.7;
+    display: none;
+}
+.view-icon{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    translate: -50% -50%;
+    display: none;
+}
+.image:hover .overlay,.image:hover .view-icon{
+    display: block;
+}
+hr{
+    height: 1px;
+    border: none;
+    background-color: var(--linecolor);
+    margin: 3px 0;
+}
+.container{
+    background-color: var(--containercolor);
+    height: 420px;
+    width: 250px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 20px 5px black ;
+}
+h2,.avator>p>span{
+    color: var(--whitecolor);
+}
+h2:hover,.avator>p>span:hover{
+    cursor: pointer;
+    color: var(--ethcolor);
+}
+.eth p{
+    color: var(--ethcolor);
+}
+.eth,.clock{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.eth-clock{
+    display: flex;
+    justify-content: space-between;
+}
+.avator img{
+    height: 30px;
+    width: 30px;
+    border: 1px solid var(--whitecolor);
+    border-radius: 50%;
+}
+.avator{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.content{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+@media (max-width:320px){
+    .container{
+        width: 225px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.attribution { font-size: 11px; text-align: center; }
+.attribution a { color: hsl(228, 45%, 44%);}
